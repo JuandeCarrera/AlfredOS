@@ -8,6 +8,14 @@ node_modules/
 out/
 build/
 dist/
+/coverage
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
 
 # Environment & Secrets
 .env
